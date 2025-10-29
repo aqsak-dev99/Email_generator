@@ -1,0 +1,13 @@
+Subject: Hey {recipient.split()[0]}! Let's catch up
+
+Hi {recipient.split()[0]},
+
+{sender} here from {company}! Just wanted to touch base and {purpose}.
+
+Got 15 minutes this week? Coffee chat? 😊
+
+Talk soon!  
+{sender}  
+{company}
+
+{today}
