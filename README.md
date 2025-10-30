@@ -9,8 +9,6 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![OS](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![Status](https://img.shields.io/badge/Build-Passing-brightgreen)
-![Last Commit](https://img.shields.io/github/last-commit/yourusername/email-generator)
-![Repo Size](https://img.shields.io/github/repo-size/yourusername/email-generator)
 
 ---
 
